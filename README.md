@@ -154,4 +154,4 @@ screenshots/06-settings.png   الإعدادات
 
 ## الترخيص
 
-حقوق النشر © 2026 Amer Omar Mahmoud (RGCAMER) — جميع الحقوق محفوظة
+حقوق النشر © 2026 Mohamed Amer (RGCAMER) — جميع الحقوق محفوظة
